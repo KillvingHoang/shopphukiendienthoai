@@ -1,0 +1,9 @@
+    </main>
+<footer class="bg-light py-3 mt-4 border-top">
+    <div class="container text-center">
+        <small>&copy; 2025 Nhóm tiểu luận Công cụ &amp; Môi trường phát triển phần mềm - Website bán phụ kiện điện thoại.</small>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
